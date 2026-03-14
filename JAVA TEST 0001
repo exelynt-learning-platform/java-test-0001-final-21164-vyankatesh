@@ -1,0 +1,16 @@
+public class Pattern {
+
+    static void printRow(int i, int n) {
+        for (int j = i; j < n; j++) System.out.print(" ");
+        for (int j = 1; j <= 2 * i - 1; j++)
+            System.out.print((j == 1 || j == 2 * i - 1) ? "*" : " ");
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+
+        for (int i = 1; i <= n; i++) printRow(i, n);
+        for (int i = n - 1; i >= 1; i--) printRow(i, n);
+    }
+}
